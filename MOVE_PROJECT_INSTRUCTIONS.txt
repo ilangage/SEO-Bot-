@@ -1,0 +1,36 @@
+============================================
+  PROJECT LOCATION CHANGE - INSTRUCTIONS
+============================================
+
+Current location (may be in iCloud):
+  /Users/kaana/Documents/seo bot next/b_3PQWX4kVOty-1772623901080
+
+Recommended new location (fully local, no iCloud):
+  /Users/kaana/Projects/seo-bot-next
+  or
+  /Users/kaana/seo-bot-next
+
+--------------------------------------------
+STEPS (run in Terminal):
+--------------------------------------------
+
+1. Create the new folder (e.g. Projects in your home):
+   mkdir -p /Users/kaana/Projects
+
+2. Copy the whole project to the new location:
+   cp -R "/Users/kaana/Documents/seo bot next/b_3PQWX4kVOty-1772623901080" /Users/kaana/Projects/seo-bot-next
+
+3. Go to the new folder and run the app:
+   cd /Users/kaana/Projects/seo-bot-next
+   npm install
+   npm run dev
+
+4. Open in browser: http://127.0.0.1:3000 (or 3001 if 3000 is in use)
+
+5. Optional: Open the NEW folder in Cursor/VS Code:
+   File → Open Folder → /Users/kaana/Projects/seo-bot-next
+
+--------------------------------------------
+After you confirm the new copy works, you can
+delete the old folder from Documents if you want.
+--------------------------------------------
